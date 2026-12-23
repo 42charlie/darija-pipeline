@@ -73,7 +73,7 @@ The dataset captures major cultural voices across the contemporary North African
 | **ElGrandeToto** | 825 | Morocco (Casablanca) / Trap & Darija-French-English hybrid | 
 | **Moro** | 724 | Morocco (Casablanca / Switzerland) / Boom Bap & Street Rap | 
 | **L’Morphine** | 712 | Morocco (Salé) / Complex Arabizi & Multi-syllabic rhyme | 
-| **DAK** | 649 | Morocco (Tangier) / Northern Darija Rap & Drill | 
+| **DAK** | 649 | Algeria (Annaba) / Algerian Darija Rap & Drill | 
 | **Don Bigg** | 593 | Morocco (Casablanca) / Classic & Hardcore Rap | 
 | **Draganov** | 500 | Morocco (Oujda) / Eastern Darija Melodic Trap & Production | 
 | **Kira7** | 477 | Morocco / Modern Melodic Trap | 
