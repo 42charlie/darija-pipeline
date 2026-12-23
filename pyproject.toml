@@ -1,17 +1,13 @@
 [project]
 name = "darija-pipeline"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "Ahmed Sadik", email = "ahsadik@student.1337.ma" }
-]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "requests",
+    "tqdm",
+    "selectolax",
+    "python-dotenv>=1.2.4",
+]
 
-[project.scripts]
-darija-pipeline = "darija_pipeline:main"
-
-[build-system]
-requires = ["uv_build>=0.12.12,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false

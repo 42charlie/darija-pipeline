@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+.env
+
+# Large data artifacts
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+exports/
+*.jsonl
+darija_lm_corpus.txt
